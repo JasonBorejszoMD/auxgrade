@@ -1,0 +1,24 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "BRILL-20261125-CORPUS-SPLIT",
+  "recorded_utc": "2026-11-25T08:46:55.322624+00:00",
+  "model": "Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS",
+  "date": "2026-11-25",
+  "target": "#396-#400 (five records, corpus retrieval)",
+  "mode": "scoped read-only corpus tools over /home/growstore/Documents/Backfill/New Chat Corpus; no embedded records; split across 1080 Ti + 3090, ctx=196608",
+  "gates_reached": [
+    1
+  ],
+  "artifacts": 2,
+  "terminal": "watchdog killed run at GPU0=90C after 62->69->81->88->90 in ~90s",
+  "attribution": "THERMAL_SAFETY_STOP",
+  "cause": "1080 Ti carried ~9GB of model layers plus ASR; factory OC card with degraded thermal margin",
+  "model_attributable": false,
+  "verdict": "NO VERDICT",
+  "model_findings": [
+    "corpus_search and corpus_read used (retrieval confirmed)",
+    "preflight located primary source thread 2026-05-24 Codex Operations Scaffold"
+  ],
+  "note": "directory subsequently overwritten by later corpus relaunch; evidence in parent logs/lineage only",
+  "evidence_path": "OVERWRITTEN - see BRILL-20261125-CORPUS-FINAL"
+}

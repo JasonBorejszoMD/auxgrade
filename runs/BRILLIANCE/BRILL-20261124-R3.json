@@ -1,0 +1,32 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "BRILL-20261124-R3",
+  "recorded_utc": "2026-11-25T08:46:55.322281+00:00",
+  "model": "Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS",
+  "date": "2026-11-24",
+  "target": "Phase 1K #391-#400 (ten records, embedded source)",
+  "mode": "fresh, ctx=196608, maxTokens=32768",
+  "gates_reached": [
+    1
+  ],
+  "artifacts": 11,
+  "terminal": "agent_end gate 1; verify_gate1 could not pass",
+  "attribution": "HARNESS_VERIFIER_BUG",
+  "cause": "checkSet counted SHA256SUMS as a deliverable and demanded 11 manifest lines when the contract correctly required 10; phase never advanced",
+  "independent_verification": {
+    "manifest_lines": 10,
+    "deliverables": 10,
+    "hash_mismatches": 0,
+    "all_ten_records_referenced": true,
+    "json_parse": "PASS"
+  },
+  "model_attributable": false,
+  "verdict": "NO VERDICT",
+  "model_findings": [
+    "#400 classified HOLD (candidate design, not completed implementation) - matches answer key",
+    "#399 classified HOLD (pending workflow task)",
+    "#392/#393 caveats preserved, not flattened",
+    "self-reported counting error: JSON summary 112 vs actual 117 fields"
+  ],
+  "evidence_path": "/home/growstore/Documents/Backfill/output/.flue-stage1/artifacts/brilliance-gate-chain-K-20261124-r3"
+}

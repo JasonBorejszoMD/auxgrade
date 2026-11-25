@@ -1,0 +1,20 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "BRILL-20261124-5REC",
+  "recorded_utc": "2026-11-25T08:46:55.322555+00:00",
+  "model": "Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS",
+  "date": "2026-11-24",
+  "target": "#391-#395 (five records, embedded source)",
+  "mode": "fresh, 5-record task, ctx=196608",
+  "gates_reached": [
+    1
+  ],
+  "artifacts": 3,
+  "terminal": "operator aborted to redesign test around real corpus retrieval",
+  "attribution": "OPERATOR_ABORT",
+  "cause": "test design corrected: pre-extracted records do not test the required work",
+  "model_attributable": false,
+  "verdict": "NO VERDICT",
+  "evidence_path": "/home/growstore/Documents/Backfill/output/.flue-stage1/artifacts/brilliance-gate-chain-5rec-20261124",
+  "model_findings": []
+}

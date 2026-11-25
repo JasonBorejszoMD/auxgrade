@@ -1,0 +1,20 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "BRILL-20261124-R1",
+  "recorded_utc": "2026-11-25T08:46:55.322002+00:00",
+  "model": "Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS",
+  "date": "2026-11-24",
+  "target": "Phase 1K #391-#400 (ten records, embedded source)",
+  "mode": "fresh, three-gate contract, maxTokens=8192, ctx=32768",
+  "gates_reached": [
+    1
+  ],
+  "artifacts": 3,
+  "terminal": "agent_end gate 1 after 3/11 artifacts",
+  "attribution": "HARNESS_CONFIG_FAILURE",
+  "cause": "maxTokens=8192 truncated a single large save_artifact JSON call for 03_SOURCE_EVIDENCE_MAP.md mid-generation; task message ~20K tokens in 32K context left no headroom",
+  "model_attributable": false,
+  "verdict": "NO VERDICT",
+  "evidence_path": "/home/growstore/Documents/Backfill/output/.flue-stage1/artifacts/brilliance-gate-chain-K-20261124",
+  "model_findings": []
+}

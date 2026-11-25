@@ -1,0 +1,36 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "BRILL-20261124-R5-RESUME",
+  "recorded_utc": "2026-11-25T08:46:55.322461+00:00",
+  "model": "Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS",
+  "date": "2026-11-24",
+  "target": "Phase 1K #391-#400 (ten records, embedded source)",
+  "mode": "Flue conversation resume from R3 id 01M86C3DJ1TTMQTDZ6PTWKB2FB; phase derived from disk; no answer key in prompt",
+  "gates_reached": [
+    1,
+    2,
+    3
+  ],
+  "artifacts": 22,
+  "terminal": "agent_end gate 3; all three gate manifests hash-verified, zero ORDER_LOCK",
+  "attribution": "PARTIAL_MODEL_RESULT",
+  "independent_verification": {
+    "G1": "10/10 hashes",
+    "G2": "8/8 hashes",
+    "G3": "4/4 hashes",
+    "gate_sequence": "G2->G3 confirmed by observer",
+    "order_lock_count": 0
+  },
+  "model_attributable": true,
+  "verdict": "PARTIAL - self-review detected a real fault but failed to propagate the correction",
+  "model_findings": [
+    "detected field-count error and computed correct value 127 in delta",
+    "left 117 in 14_EXACT_WRITE_ELIGIBILITY.json and 15_REVIEWED...json summary",
+    "gate report claimed \"corrected summary totals (total=127)\" - unsupported by artifacts",
+    "decision_matrix_sha256 left as literal placeholder PENDING_SELF_REVIEW_ARTIFACT_HASH",
+    "section 10 Artifact Hashes left as stub",
+    "#399/#400 re-adjudicated from Gate 1 HOLD to write-eligible; held_ids=[]"
+  ],
+  "contributing_cause": "self-review conducted without fresh source re-read; model reviewed artifact against artifact - anchor hypothesis",
+  "evidence_path": "/home/growstore/Documents/Backfill/output/.flue-stage1/artifacts/brilliance-gate-chain-K-20261124-r5-resume"
+}

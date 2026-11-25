@@ -1,0 +1,20 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "BRILL-20261124-R2",
+  "recorded_utc": "2026-11-25T08:46:55.322181+00:00",
+  "model": "Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS",
+  "date": "2026-11-24",
+  "target": "Phase 1K #391-#400",
+  "mode": "fresh, ctx=65536, maxTokens=24576",
+  "gates_reached": [
+    1
+  ],
+  "artifacts": 0,
+  "terminal": "superseded by restart to maximize VRAM window",
+  "attribution": "HARNESS_SUPERSEDED",
+  "cause": "context raised then relaunched before artifacts accumulated",
+  "model_attributable": false,
+  "verdict": "NO VERDICT",
+  "evidence_path": "/home/growstore/Documents/Backfill/output/.flue-stage1/artifacts/brilliance-gate-chain-K-20261124-r2",
+  "model_findings": []
+}

@@ -1,0 +1,32 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "BRILL-20261125-CORPUS-FINAL",
+  "recorded_utc": "2026-11-25T08:46:55.322696+00:00",
+  "model": "Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS",
+  "date": "2026-11-25",
+  "target": "#396-#400 (five records, corpus retrieval)",
+  "mode": "3090-only, ctx=131072, maxTokens=24576; bounded corpus_read 6000 chars, search cap 10; fixed contract language",
+  "gates_reached": [
+    1
+  ],
+  "artifacts": 11,
+  "terminal": "Gate 1 complete; verify_gate1 failed on 34-byte warmup artifact; no Gate 2",
+  "attribution": "HARNESS_THRESHOLD_BUG",
+  "cause": "verifier required every artifact >100 bytes; warmup marker file is legitimately 34 bytes",
+  "independent_verification": {
+    "manifest_lines": 10,
+    "deliverables": 10,
+    "hash_mismatches": 0,
+    "corpus_search_calls": 64,
+    "corpus_read_calls": 94,
+    "report_routed": "reports/AUXMEM-P1K-09_RUN_REPORT.md"
+  },
+  "model_attributable": false,
+  "verdict": "NO VERDICT",
+  "model_findings": [
+    "fixed three genuine verifier findings between two verify_gate1 calls: manifest coverage 9->10, hash mismatch 1->0, missing #397/#398 in run report -> all ten referenced",
+    "located source threads for #396-#400 in corpus",
+    "produced complete Gate 1 package with correct hashes"
+  ],
+  "evidence_path": "/home/growstore/Documents/Backfill/output/AUXMEM-P1K-CLEANROOM-BRILLIANCE-20261124-CORPUS"
+}
