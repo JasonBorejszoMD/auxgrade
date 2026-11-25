@@ -1,0 +1,19 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "MUSE-20261125-LABEL-CORRECTION",
+  "recorded_utc": "2026-11-25T09:08:03.470760+00:00",
+  "event": "filename size-label correction",
+  "model_tag": "Muse-Glimmer",
+  "old_name": "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf",
+  "new_name": "Muse-Glimmer-28B-KQuant-17GB-Q4_K_M.gguf",
+  "basis": "GGUF header general.name=Muse Glimmer Hf, general.size_label=28B; filename said 30B",
+  "bytes": 16756683904,
+  "sha256_before": "4cc57c0f51040a226e5a72cc47b7613f7772950e460a665f7083de89f183f60e",
+  "sha256_after": "4cc57c0f51040a226e5a72cc47b7613f7772950e460a665f7083de89f183f60e",
+  "inode_preserved": 5917084,
+  "hardlinks": 1,
+  "content_unchanged": true,
+  "harness_reference_updated": "src/agents/persona-review.ts",
+  "model_index": "BLOCKED - /mnt/AUX-CCTV-4TB not mounted; INDEX.tsv not updated",
+  "authorization": "owner direct instruction 2026-11-25"
+}
