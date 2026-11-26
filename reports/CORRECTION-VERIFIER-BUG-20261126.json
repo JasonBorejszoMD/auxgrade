@@ -1,0 +1,27 @@
+{
+ "record_schema": "AuxGrade/1.0",
+ "run_id": "CORRECTION-VERIFIER-BUG-20261126",
+ "recorded_utc": "2026-11-26T21:49:08.080558+00:00",
+ "date": "2026-11-26",
+ "type": "root-cause correction",
+ "title": "Verifier schema mismatch invalidated earlier field-population verdicts",
+ "finding": {
+  "root_cause": "Uplift/gate verifiers checked V2.1 fields under a nested key `proposed_fields`, but corpus packages use a FLAT record format with fields directly on the record object. Verifier reported fields missing even when present and correct.",
+  "on_disk_verification": {
+   "MUSE-396-400 (run1)": "V2.1 fields present in FLAT format (4/4 spot-check)",
+   "FABLE-406-410": "V2.1 fields present in FLAT format (4/4)",
+   "MUSE-401-405 (run2)": "V2.1 fields present in nested format (4/4)"
+  },
+  "probe_result": "single-field probe on #400 produced exact correct value chat_started_at 2026-05-25T00:34:56.875031+02:00 from conversation.json epoch 1779662096.875031",
+  "middle_test_result": "one-record/ten-field test produced all ten correct V2.1 values; model used STOP to report validator reading a different shape",
+  "fix": "verifier updated to handle both flat and nested formats (sha 49b7b12e...)"
+ },
+ "withdrawn_claims": [
+  "Muse run1 left V2.1 fields absent (0/10) - measurement artifact, not model result",
+  "Fable failed to populate V2.1 fields - measurement artifact",
+  "rule placement fixed Muse's field population - unsupported; both formats had fields present"
+ ],
+ "still_standing": "NEO-CODE long-horizon zero-artifact run (genuinely wrote no deliverables; independent of verifier key).",
+ "auxmemory_record": 1241,
+ "owner_authorized": true
+}

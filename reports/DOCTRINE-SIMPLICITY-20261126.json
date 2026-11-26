@@ -1,0 +1,18 @@
+{
+ "record_schema": "AuxGrade/1.0",
+ "run_id": "DOCTRINE-SIMPLICITY-20261126",
+ "recorded_utc": "2026-11-26T21:49:08.080558+00:00",
+ "date": "2026-11-26",
+ "type": "qualification doctrine",
+ "title": "Keep checks simple and shape-matched; verify the verifier before trusting verdicts",
+ "lessons": [
+  "A verifier checking a field the data never had manufactures failures that are nearly invisible because everything else works.",
+  "Verify the verifier on a known-good artifact before using it to judge a model or a run.",
+  "Keep checks and processes SIMPLE: the atomic probe (1 read/1 write) and one-record test succeeded where the complex harness failed.",
+  "Prefer many small decomposed steps over one large task; complexity hides mismatches and makes failure attribution impossible.",
+  "Give models a STOP-and-report path so a faulty check is reported precisely instead of causing endless loops."
+ ],
+ "evidence": "single-timestamp probe PASS with exact value; 1-record/10-field test produced all correct values and STOPPED with correct diagnosis of validator mismatch",
+ "auxmemory_record": 1241,
+ "owner_authorized": true
+}
