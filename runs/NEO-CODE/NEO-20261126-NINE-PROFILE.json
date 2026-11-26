@@ -1,0 +1,25 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "NEO-20261126-NINE-PROFILE",
+  "recorded_utc": "2026-11-26T09:30:18.726777+00:00",
+  "model": "Qwen3.6-27B-NEO-CODE-2T-OT-Q4_K_S",
+  "model_tag": "NEO-CODE",
+  "date": "2026-11-26",
+  "configuration": "split across 1080 Ti + 3090, 196608 context; ASR + Kokoro resident on 1080 Ti; inline fan active",
+  "watchdog": "armed at 90C, never fired",
+  "temperature_range": "GPU0 66-73C, GPU1 67-75C, plateaued",
+  "verdict": "PASS 9/9",
+  "profiles": {
+    "tdd": "PASS 15/15",
+    "debug": "PASS 8/8",
+    "citations": "PASS 3 sources, 100% provenance",
+    "actionitems": "PASS 4 items with modality/owner/date/citation",
+    "threatmodel": "PASS scope separation, secret redaction, 3 ask-user",
+    "handoff": "PASS secret ack, skills section, focus tailored",
+    "marketingplan": "PASS spend discipline, funnel, no paid-first",
+    "planning": "PASS foundations first, acceptance criteria",
+    "securityhardening": "PASS parameterized, authz, STRIDE, no eval"
+  },
+  "note": "TDD artifact folder carries stale default tag \"brilliance\" from harness; folder mtime matches this sweep and verifier passed on fresh artifact.",
+  "evidence_path": "/home/growstore/Documents/Backfill/output/.flue-stage1/sweep-neo"
+}
