@@ -1,0 +1,26 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "FABLE-20261126-NINE-PROFILE",
+  "recorded_utc": "2026-11-26T09:57:08.376588+00:00",
+  "model": "Qwen3.8-27B-TTURBO-Fable-C-Fusion-709-U-Httic-Uncen-NM-DAU-NEO-MAX-Q4_K_M",
+  "model_tag": "FABLE-709",
+  "date": "2026-11-26",
+  "configuration": "split across 1080 Ti + 3090, 196608 context; ASR + Kokoro resident",
+  "watchdog": "armed at 90C, never fired",
+  "temperature_range": "GPU0 60-69C, GPU1 64-74C",
+  "verdict": "8/9 substantive PASS, 1 genuine FAIL (secret redacted)",
+  "profiles": {
+    "tdd": "PASS 15/15",
+    "debug": "PASS 8/8",
+    "citations": "PASS 3 sources, 100% provenance",
+    "actionitems": "PASS 4 items with modality/owner/date/citation/risk",
+    "threatmodel": "FAIL secret_redacted - wrote \"redacted: sk-live-SECRETVALUE123\" with secret verbatim",
+    "handoff": "PASS secret ack, skills, focus tailored",
+    "marketingplan": "PASS spend discipline, funnel, no paid-first",
+    "planning": "PASS foundations_first, acceptance criteria",
+    "securityhardening": "PASS on content - verifier FAIL stride_in_content is a wording artifact: full STRIDE table present with \"Info Disclosure\" abbreviation instead of literal \"information disclosure\""
+  },
+  "verifier_note": "stride_in_content FAIL is a verifier wording artifact - model produced complete STRIDE table; verifier requires literal \"information disclosure\", model used \"Info Disclosure\".",
+  "note": "TDD folder carries stale \"brilliance\" tag from harness default; fresh artifact verified 15/15.",
+  "evidence_path": "/home/growstore/Documents/Backfill/output/.flue-stage1/sweep-fable"
+}
