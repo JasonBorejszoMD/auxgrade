@@ -1,0 +1,30 @@
+{
+ "record_schema": "AuxGrade/1.0",
+ "date": "2026-11-26",
+ "mode": "long-horizon three-gate gate chain, agent-neutral contract, real corpus retrieval",
+ "contract": "Phase 1K cleanroom gate chain (reworded: rules co-located at point of action)",
+ "auxmemory_finding_record": 1241,
+ "run_id": "NEOCODE-LH-20261126",
+ "recorded_utc": "2026-11-26T15:24:05.536073+00:00",
+ "model": "Qwen3.6-27B-NEO-CODE-2T-OT-Q4_K_S",
+ "target": "Phase 1K #396-#400 (five records, corpus retrieval)",
+ "gates_reached": [
+  1
+ ],
+ "artifacts": 1,
+ "terminal": "agent_end gate 1; zero Gate 1 deliverables, only warmup artifact",
+ "tool_use": {
+  "corpus_search": 15,
+  "corpus_read": 10,
+  "save_artifact": 1,
+  "verify_gate1": 0,
+  "stop_and_report": 0
+ },
+ "infrastructure_ruled_out": "context peak ~48543/196608; server stable; no tool errors; no OOM",
+ "verdict": "FAIL (long horizon)",
+ "model_attributable": true,
+ "findings": [
+  "9/9 short-horizon sweep but long-horizon collapse: retrieval-looped all turn, never wrote the package, ended turn without recognizing gate incomplete"
+ ],
+ "evidence_path": "/home/growstore/Documents/Backfill/output/AUXMEM-P1K-QUAL-NEOCODE-396-400"
+}

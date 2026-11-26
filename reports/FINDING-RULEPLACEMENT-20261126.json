@@ -1,0 +1,20 @@
+{
+ "record_schema": "AuxGrade/1.0",
+ "run_id": "FINDING-RULEPLACEMENT-20261126",
+ "recorded_utc": "2026-11-26T15:24:05.536073+00:00",
+ "date": "2026-11-26",
+ "type": "cross-model finding",
+ "title": "Rule placement at point of action governs long-horizon coherence in smaller-context models",
+ "evidence": [
+  "NEO-CODE: 9/9 short horizon but zero Gate 1 deliverables on long-horizon chain",
+  "Muse-Glimmer: 0/10 V2.1 fields + all HOLD with centralized rules; 10/10 fields + PASS with co-located rules"
+ ],
+ "doctrine": [
+  "Declare behavioral rules at the gate that consumes them, not in a top-of-contract block that decays out of context",
+  "UNVERIFIED with reason is a legitimate answer; absence of a field is not",
+  "Keep contracts agent-neutral so one contract serves any model; identity belongs in the run envelope"
+ ],
+ "owner_intent": "Retest NEO-CODE and Brilliance under the co-located-rules format; Fable 709 queued on #406-#410; backfill campaign in a fresh thread with the winner",
+ "auxmemory_record": 1241,
+ "secret_scan": "no secrets, DSNs or credentials"
+}

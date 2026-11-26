@@ -1,0 +1,35 @@
+{
+ "record_schema": "AuxGrade/1.0",
+ "date": "2026-11-26",
+ "mode": "long-horizon three-gate gate chain, agent-neutral contract, real corpus retrieval",
+ "contract": "Phase 1K cleanroom gate chain (reworded: rules co-located at point of action)",
+ "auxmemory_finding_record": 1241,
+ "run_id": "MUSE-LH-20261126",
+ "recorded_utc": "2026-11-26T15:24:05.536073+00:00",
+ "model": "Muse-Glimmer-28B-KQuant-17GB-Q4_K_M",
+ "target": "Phase 1K #396-#400 (centralized rules) and #401-#405 (co-located rules)",
+ "runs": [
+  {
+   "target": "#396-#400",
+   "contract": "centralized rules in §8a",
+   "artifacts": 11,
+   "terminal": "Gate 1 package written but all ten V2.1 fields absent (0/10); all five records HOLD; Gate 1 never passed",
+   "cause": "UNVERIFIED-is-valid rule lived only in top-of-contract §8a and decayed before §14 write-readiness"
+  },
+  {
+   "target": "#401-#405",
+   "contract": "co-located rules at point of action",
+   "artifacts": 11,
+   "terminal": "Gate 1 PASS; ready 4 (#401,#403,#404,#405); hold 1 (#402 genuine candidate status); 10/10 V2.1 fields present on all records",
+   "caveat": "all ten V2.1 values are UNVERIFIED — presence and classification solved, extraction fidelity not"
+  }
+ ],
+ "verdict": "PASS with reworded contract (long horizon)",
+ "model_attributable": false,
+ "findings": [
+  "Same model, same harness, same five-record shape: rule placement alone flipped HOLD-everything to a passing package",
+  "Demonstrates long-horizon coherence can be engineered into a smaller-context model by co-locating each rule at the gate that consumes it",
+  "UNVERIFIED with reason is a valid value, not evidence failure or grounds for HOLD"
+ ],
+ "evidence_path": "/home/growstore/Documents/Backfill/output/AUXMEM-P1K-QUAL-MUSE-396-400 and /home/growstore/Documents/Backfill/output/AUXMEM-P1K-QUAL-MUSE-401-405"
+}
