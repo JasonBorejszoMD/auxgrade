@@ -16,5 +16,7 @@
  ],
  "owner_intent": "Retest NEO-CODE and Brilliance under the co-located-rules format; Fable 709 queued on #406-#410; backfill campaign in a fresh thread with the winner",
  "auxmemory_record": 1241,
- "secret_scan": "no secrets, DSNs or credentials"
+ "secret_scan": "no secrets, DSNs or credentials",
+ "scope": "Rule co-location is decisive for LONG-HORIZON work, where context fills and an upfront rule block becomes stale. For SHORT-HORIZON jobs the whole contract stays in context at once, so a centralized rule block is sufficient.",
+ "retest_plan": "NEO-CODE and Brilliance to be retested under the new co-located-rules contract; earlier fails (NEO LH, Muse run 1) are explicitly marked as under the old centralized-rules format."
 }

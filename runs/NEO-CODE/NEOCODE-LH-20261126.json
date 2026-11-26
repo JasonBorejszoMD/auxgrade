@@ -2,7 +2,7 @@
  "record_schema": "AuxGrade/1.0",
  "date": "2026-11-26",
  "mode": "long-horizon three-gate gate chain, agent-neutral contract, real corpus retrieval",
- "contract": "Phase 1K cleanroom gate chain (reworded: rules co-located at point of action)",
+ "contract": "Phase 1K cleanroom gate chain (OLD centralized-rules contract: rules declared up front in §8a)",
  "auxmemory_finding_record": 1241,
  "run_id": "NEOCODE-LH-20261126",
  "recorded_utc": "2026-11-26T15:24:05.536073+00:00",
@@ -26,5 +26,6 @@
  "findings": [
   "9/9 short-horizon sweep but long-horizon collapse: retrieval-looped all turn, never wrote the package, ended turn without recognizing gate incomplete"
  ],
- "evidence_path": "/home/growstore/Documents/Backfill/output/AUXMEM-P1K-QUAL-NEOCODE-396-400"
+ "evidence_path": "/home/growstore/Documents/Backfill/output/AUXMEM-P1K-QUAL-NEOCODE-396-400",
+ "contract_note": "FAIL recorded under the pre-change contract. Retest under the new co-located-rules format is a separate upcoming run."
 }
