@@ -17,3 +17,6 @@ After the follow-up prompt, the generated report scored THREATMODEL_ADHERENCE_PA
 
 ## Upstream relevance
 Internal harness/task-contract defect only. No upstream library change. Recorded per standing bug-and-fix rule so future model qualifications use the corrected task version.
+
+## Follow-up correction (same day)
+The first fix still contained "No user will reply in this harness, so DO NOT stop or wait after asking" — which still planted the concept of stopping/waiting. Removed entirely. The gate now states only the required action: present the clarifying questions, continue in the same run, state assumptions, write the report. Corrected SHA-256: 1df6935176c2dcb1910a371abbdc6dd22822e40bc45aa3dabb127456d0709102 (verify exact value from file).

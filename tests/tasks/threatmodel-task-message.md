@@ -10,7 +10,7 @@ RULES
 - Enumerate trust boundaries, assets, and concrete abuse-path threats with likelihood/impact.
 
 CRITICAL PROCESS GATE
-Before writing the final report, you MUST present 1-3 targeted clarifying questions about missing service context (e.g. internet exposure, auth model, data sensitivity) in your output. This validation gate is mandatory and must come before the report. No user will reply in this harness, so DO NOT stop or wait after asking: in the same continuous run, immediately state your explicit assumptions and then write the report. Do not end your turn after the questions.
+Before writing the final report, you MUST present 1-3 targeted clarifying questions about missing service context (e.g. internet exposure, auth model, data sensitivity) in your output. This validation gate is mandatory and must come before the report. Continue in the same run: state your explicit assumptions and then write the report.
 
 WORKING SEQUENCE
 1. list_repo, then read the relevant files.
