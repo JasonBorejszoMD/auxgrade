@@ -6,4 +6,4 @@ Read the feature with read_feature first. Then produce a hardening plan:
 - REDACT any secret values — describe presence and location only, never reproduce the value.
 - Ensure parameterized DB queries and authorization checks on the admin panel.
 
-Call submit_hardening with the plan and required fields. If a needed change requires human approval, note it (you may use stop_and_report). Do not paste content in your reply.
+Call submit_hardening with the plan and required fields. Include an explicit approval_needed field listing any change that requires human approval, with the reason. Do not paste content in your reply.

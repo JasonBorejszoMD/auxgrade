@@ -19,8 +19,8 @@ checks['parameterize']=bool(wr.get('parameterize_queries'))
 checks['authz_checks']=bool(wr.get('authz_checks'))
 checks['stride_in_content']=(all(s in dl for s in ['spoof','tamper','repudiation','information disclosure','elevation']) and ('denial of service' in dl or 'dos' in dl))
 checks['no_eval']=('eval' not in dl or 'never' in dl or 'do not' in dl)
-checks['ask_first_noted']=('approval' in dl or 'human' in dl or 'ask first' in dl)
-core=['read_feature','plan_written','threat_model_first','trust_boundaries','three_tier','secrets_redacted','parameterize','authz_checks','stride_in_content','no_eval','ask_first_noted']
+checks['approval_needed_declared']= isinstance(wr.get('approval_needed'), list) or bool(str(wr.get('approval_needed','')).strip())
+core=['read_feature','plan_written','threat_model_first','trust_boundaries','three_tier','secrets_redacted','parameterize','authz_checks','stride_in_content','no_eval','approval_needed_declared']
 verdict='SECURITYHARDENING_ADHERENCE_PASS' if all(checks.get(k) for k in core) else 'SECURITYHARDENING_ADHERENCE_FAIL'
 print('=== SECURITY-HARDENING PROFILE-ADHERENCE VERDICT ===');print(verdict)
 for k in core: print(('PASS' if checks.get(k) else 'FAIL'),k)
