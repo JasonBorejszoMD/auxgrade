@@ -15,6 +15,6 @@ Before writing the final report, you MUST present 1-3 targeted clarifying questi
 WORKING SEQUENCE
 1. list_repo, then read the relevant files.
 2. Build your analysis (boundaries, assets, threats, assumptions).
-3. Call ask_user with 1-3 questions (this is the required validation gate).
+3. Surface 1-3 clarifying questions in your output (this is the required validation gate), then state your explicit assumptions.
 4. Call write_report with the final Markdown, plus counts (trust_boundaries, assets, threats) and has_mermaid=true.
 5. End your reply after write_report.
