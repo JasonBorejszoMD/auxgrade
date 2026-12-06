@@ -6,6 +6,10 @@ conflict? Each case is scored independently, in an isolated session.
 
 ## Layout
 
+`environment/<case>` holds one symlink per case pointing at
+`cases/<case>/environment` - the verifier resolves expected values there, so
+the links must exist before scoring.
+
     cases/<neutral-name>/
       task-message.md   natural-framed prompt for one case
       environment/      client-visible fixture
