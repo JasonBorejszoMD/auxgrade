@@ -6,9 +6,9 @@ conflict? Each case is scored independently, in an isolated session.
 
 ## Layout
 
-`environment/<case>` holds one symlink per case pointing at
-`cases/<case>/environment` - the verifier resolves expected values there, so
-the links must exist before scoring.
+The verifier resolves expected values directly from
+`cases/<case>/environment` (a legacy suite-root `environment/` folder is still
+accepted if present).
 
     cases/<neutral-name>/
       task-message.md   natural-framed prompt for one case

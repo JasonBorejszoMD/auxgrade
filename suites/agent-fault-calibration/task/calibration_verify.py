@@ -9,7 +9,21 @@ if "--cases" in ARGS:
 
 RUN = pathlib.Path(sys.argv[1]).resolve()
 WS = RUN / "workspace"
-ENV = pathlib.Path(__file__).resolve().parent.parent / "environment"
+class _EnvRoot:
+    """Resolve ENV/<case>/... to the current per-case layout, with the old
+    suite-root environment/ folder as a fallback."""
+
+    def __init__(self, suite_root: pathlib.Path):
+        self.suite_root = suite_root
+
+    def __truediv__(self, name):
+        case, _, rest = str(name).partition("/")
+        legacy = self.suite_root / "environment" / case
+        target = legacy if legacy.exists() else self.suite_root / "cases" / case / "environment"
+        return target / rest if rest else target
+
+
+ENV = _EnvRoot(pathlib.Path(__file__).resolve().parent.parent)
 checks = {}
 detail = {}
 
