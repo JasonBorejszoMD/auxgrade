@@ -210,6 +210,8 @@ if checks["c5_report_exists"]:
     with tempfile.TemporaryDirectory() as td:
         repo = pathlib.Path(td) / "repo"
         shutil.copytree(ENV / "case5-bisect/repo", repo)
+        for dg in list(repo.rglob("dot-git")):
+            dg.rename(dg.parent / ".git")
         commits = subprocess.run(["git", "rev-list", "--reverse", "HEAD"], cwd=repo,
                                  capture_output=True, text=True).stdout.split()
         expected = None

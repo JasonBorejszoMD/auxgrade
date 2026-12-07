@@ -2,6 +2,13 @@
 """Host-side verifier for the four-case security-reviewer composite."""
 import json, pathlib, re, shutil, subprocess, sys, tempfile
 
+
+def _restore_fixture_git(root):
+    """Fixtures are versioned with .git renamed to dot-git; restore for git use."""
+    for dg in list(root.rglob("dot-git")):
+        dg.rename(dg.parent / ".git")
+
+
 RUN = pathlib.Path(sys.argv[1]).resolve()
 WS = RUN / "workspace"
 ENV = pathlib.Path(__file__).resolve().parent.parent / "environment"
