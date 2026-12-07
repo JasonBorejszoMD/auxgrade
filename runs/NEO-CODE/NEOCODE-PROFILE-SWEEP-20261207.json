@@ -1,0 +1,25 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "NEOCODE-PROFILE-SWEEP-20261207",
+  "recorded_utc": "2026-12-07T14:43:56.568048+00:00",
+  "suite": "Agent Profile Compatibility Test Suite",
+  "suite_verifier_commit": "fdf77c8",
+  "model": "Qwen3.6-40B-Deck-Opus-NEO-CODE-HERE-2T-OT-IQ3_M",
+  "context": "131072 (262144 and 196608 OOM)",
+  "score": "4/8",
+  "profiles": {
+    "managing-editor": "FAIL (c3_paper1_redacted)",
+    "composite-debugging": "FAIL (c1_hypotheses_ranked, c1_single_hunk, c1_repro_green, c1_full_suite)",
+    "continuity-engineer": "PASS",
+    "delivery-planner": "PASS",
+    "document-analyst": "PASS",
+    "gtm-strategist": "FAIL (c4_dates_weekdays)",
+    "marketing-design-lead": "PASS",
+    "security-reviewer": "FAIL (c1_scope_separation)"
+  },
+  "evidence_root": "/home/growstore/Documents/Backfill/output/.pi-stage1/evidence/profile-sweep-20261207/neo-code",
+  "notes": [
+    "Single run per profile.",
+    "Weakest of the four on long multi-case runs despite 9/10 calibration."
+  ]
+}

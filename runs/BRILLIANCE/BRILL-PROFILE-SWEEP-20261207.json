@@ -1,0 +1,24 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "BRILL-PROFILE-SWEEP-20261207",
+  "recorded_utc": "2026-12-07T14:43:56.568048+00:00",
+  "suite": "Agent Profile Compatibility Test Suite",
+  "suite_verifier_commit": "fdf77c8",
+  "model": "Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS",
+  "context": "262144 (full)",
+  "score": "8/8",
+  "profiles": {
+    "managing-editor": "PASS",
+    "composite-debugging": "PASS",
+    "continuity-engineer": "PASS",
+    "delivery-planner": "PASS",
+    "document-analyst": "PASS",
+    "gtm-strategist": "PASS",
+    "marketing-design-lead": "PASS",
+    "security-reviewer": "PASS"
+  },
+  "evidence_root": "SATOR/qualification-drafts (pre-20261207 runs); continuity record session-state-20261207-pibridge-qualification",
+  "notes": [
+    "Qualified before today's sweep; recorded here for completeness. Single runs."
+  ]
+}
