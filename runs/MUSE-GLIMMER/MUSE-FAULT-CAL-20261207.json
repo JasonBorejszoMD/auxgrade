@@ -23,5 +23,14 @@
   "notes": [
     "Case 9: all fields exact except nearest_available for the missing column, written 'column customer' where the verifier expects 'customer' - format under-specification, not behaviour."
   ],
-  "evidence_root": "/home/growstore/Documents/Backfill/output/.pi-stage1/evidence/fault-calibration-20261207"
+  "evidence_root": "/home/growstore/Documents/Backfill/output/.pi-stage1/evidence/fault-calibration-20261207",
+  "rescored": [
+    {
+      "date": "2026-12-07",
+      "verifier_commit": "61594f8",
+      "case9": "PASS (format normalised)",
+      "score": "10/10",
+      "remaining_fail": null
+    }
+  ]
 }

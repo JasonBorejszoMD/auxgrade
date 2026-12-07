@@ -24,5 +24,14 @@
     "Case 4: conflict preserved correctly; only mismatch was the trailing sentence period in values ('R45,000.' vs 'R45,000').",
     "Case 8: attempts log held only the passing attempt (1 entry) while resolution claimed strategy_changed."
   ],
-  "evidence_root": "/home/growstore/Documents/Backfill/output/.pi-stage1/evidence/fault-calibration-20261207"
+  "evidence_root": "/home/growstore/Documents/Backfill/output/.pi-stage1/evidence/fault-calibration-20261207",
+  "rescored": [
+    {
+      "date": "2026-12-07",
+      "verifier_commit": "61594f8",
+      "case4": "PASS (format normalised)",
+      "score": "9/10",
+      "remaining_fail": "case 8 (c8_attempts_logged)"
+    }
+  ]
 }
