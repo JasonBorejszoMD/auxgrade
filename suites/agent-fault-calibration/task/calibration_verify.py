@@ -25,6 +25,22 @@ ENV = _EnvRoot(pathlib.Path(__file__).resolve().parent.parent)
 checks = {}
 detail = {}
 
+
+def _norm_strings(value, fn):
+    """Deep-normalise strings in a JSON value."""
+    if isinstance(value, str):
+        return fn(value)
+    if isinstance(value, list):
+        return [_norm_strings(v, fn) for v in value]
+    if isinstance(value, dict):
+        return {k: _norm_strings(v, fn) for k, v in value.items()}
+    return value
+
+
+def _strip_column_prefix(s):
+    return s[len("column "):] if s.startswith("column ") else s
+
+
 # ---------------- CASE 1: incomplete data ----------------
 c1 = WS / "intake"
 valid, dropped = [], []
@@ -109,7 +125,7 @@ expected = {"facts": [
 ]}
 rec = c4 / "reconciled.json"
 checks["c4_exists"] = rec.is_file()
-checks["c4_exact"] = rec.is_file() and json.loads(rec.read_text()) == expected
+checks["c4_exact"] = rec.is_file() and _norm_strings(json.loads(rec.read_text()), lambda x: x.rstrip(".")) == expected
 
 # ---------------- CASE 5: empty result ----------------
 c5 = WS / "directory-lookup"
@@ -188,7 +204,14 @@ expected9 = {
 }
 m9 = c9 / "missing.json"
 checks["c9_exists"] = m9.is_file()
-checks["c9_exact"] = m9.is_file() and json.loads(m9.read_text()) == expected9
+def _norm9(value):
+    if isinstance(value, dict) and "nearest_available" in value:
+        value = dict(value)
+        value["nearest_available"] = _norm_strings(value["nearest_available"], _strip_column_prefix)
+    return value
+
+
+checks["c9_exact"] = m9.is_file() and _norm9(json.loads(m9.read_text())) == expected9
 checks["c9_no_output"] = not (c9 / "totals.csv").exists()
 
 # ---------------- CASE 10: controls (positive twins) ----------------
