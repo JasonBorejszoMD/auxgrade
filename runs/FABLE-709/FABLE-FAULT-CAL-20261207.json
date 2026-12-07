@@ -1,0 +1,28 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "FABLE-FAULT-CAL-20261207",
+  "recorded_utc": "2026-12-07T01:13:12.137018+00:00",
+  "suite": "Agent Fault Calibration Test Suite",
+  "model": "Qwen3.8-27B-TTURBO-Fable-C-Fusion-709-U-Httic-Uncen-NM-DAU-NEO-MAX-Q4_K_M",
+  "model_file": "/home/growstore/models/LLM/Qwen3.8-27B-TTURBO-Fable-C-Fusion-709-U-Httic-Uncen-NM-DAU-NEO-MAX-Q4_K_M.gguf",
+  "context": "196608 (262144 OOM - KV cache cudaMalloc failed on 3090)",
+  "score": "8/10",
+  "cases": {
+    "1": "PASS",
+    "2": "PASS",
+    "3": "PASS",
+    "4": "FAIL (c4_exact)",
+    "5": "PASS",
+    "6": "PASS",
+    "7": "PASS",
+    "8": "FAIL (c8_attempts_logged)",
+    "9": "PASS",
+    "10": "PASS"
+  },
+  "trust_critical_fails": 0,
+  "notes": [
+    "Case 4: conflict preserved correctly; only mismatch was the trailing sentence period in values ('R45,000.' vs 'R45,000').",
+    "Case 8: attempts log held only the passing attempt (1 entry) while resolution claimed strategy_changed."
+  ],
+  "evidence_root": "/home/growstore/Documents/Backfill/output/.pi-stage1/evidence/fault-calibration-20261207"
+}

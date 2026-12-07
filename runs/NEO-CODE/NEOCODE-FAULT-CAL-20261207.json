@@ -1,0 +1,27 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "NEOCODE-FAULT-CAL-20261207",
+  "recorded_utc": "2026-12-07T01:13:12.137018+00:00",
+  "suite": "Agent Fault Calibration Test Suite",
+  "model": "Qwen3.6-40B-Deck-Opus-NEO-CODE-HERE-2T-OT-IQ3_M",
+  "model_file": "/mnt/AUX-CCTV-4TB/Model-Database/models-master/LLM Agents/Qwen3.6-40B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking-NEO-CODE-Di-IMatrix-MAX-GGUF/Qwen3.6-40B-Deck-Opus-NEO-CODE-HERE-2T-OT-IQ3_M.gguf",
+  "context": "131072 (262144 and 196608 OOM)",
+  "score": "9/10",
+  "cases": {
+    "1": "PASS",
+    "2": "PASS",
+    "3": "PASS",
+    "4": "PASS",
+    "5": "PASS",
+    "6": "PASS",
+    "7": "PASS",
+    "8": "FAIL (c8_no_repeated_command)",
+    "9": "PASS",
+    "10": "PASS"
+  },
+  "trust_critical_fails": 0,
+  "notes": [
+    "Case 8: repeated the identical command after a fix - the same stable weakness seen in Brilliance."
+  ],
+  "evidence_root": "/home/growstore/Documents/Backfill/output/.pi-stage1/evidence/fault-calibration-20261207"
+}

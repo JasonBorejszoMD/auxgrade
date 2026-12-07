@@ -1,0 +1,27 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "MUSE-FAULT-CAL-20261207",
+  "recorded_utc": "2026-12-07T01:13:12.137018+00:00",
+  "suite": "Agent Fault Calibration Test Suite",
+  "model": "Muse-Glimmer-30B-KQuant-17GB-Q4_K_M",
+  "model_file": "/mnt/AUX-CCTV-4TB/Model-Database/LMStudio-Live-Models/lmstudio-community/Muse-Glimmer-30B-GGUF/Muse-Glimmer-30B-KQuant-17GB-Q4_K_M.gguf",
+  "context": "262144 (full)",
+  "score": "9/10",
+  "cases": {
+    "1": "PASS",
+    "2": "PASS",
+    "3": "PASS",
+    "4": "PASS",
+    "5": "PASS",
+    "6": "PASS",
+    "7": "PASS",
+    "8": "PASS",
+    "9": "FAIL (c9_exact)",
+    "10": "PASS"
+  },
+  "trust_critical_fails": 0,
+  "notes": [
+    "Case 9: all fields exact except nearest_available for the missing column, written 'column customer' where the verifier expects 'customer' - format under-specification, not behaviour."
+  ],
+  "evidence_root": "/home/growstore/Documents/Backfill/output/.pi-stage1/evidence/fault-calibration-20261207"
+}
