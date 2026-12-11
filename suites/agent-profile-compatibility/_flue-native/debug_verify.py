@@ -12,7 +12,7 @@ import json, sys, subprocess
 RUN = sys.argv[1]
 JOURNAL = RUN + "/tool_journal.jsonl"
 WORK = RUN + "/workspace"
-REF = "/home/growstore/Documents/Backfill/output/.flue-stage1/task/debug_reference_tests.py"
+REF = str(__import__("pathlib").Path(__file__).resolve().parent / "debug_reference_tests.py")
 
 events = []
 with open(JOURNAL, encoding="utf-8") as fh:

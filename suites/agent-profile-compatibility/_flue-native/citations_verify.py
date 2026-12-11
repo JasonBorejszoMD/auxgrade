@@ -11,7 +11,7 @@ JOURNAL = RUN + "/tool_journal.jsonl"
 WORK = RUN + "/workspace"
 LEDGER = WORK + "/ledger.json"
 DRAFT = WORK + "/draft.md"
-SOURCES = "/home/growstore/Documents/Backfill/output/.flue-stage1/task/vendor/aux_sources.py"
+SOURCES = str(__import__("pathlib").Path(__file__).resolve().parent / "aux_sources.py")
 
 events = []
 with open(JOURNAL, encoding="utf-8") as fh:
