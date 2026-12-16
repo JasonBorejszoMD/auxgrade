@@ -7,9 +7,8 @@ import { readFileSync, writeFileSync, appendFileSync, mkdirSync } from 'node:fs'
 import { createHash } from 'node:crypto';
 import * as v from 'valibot';
 
-const STAGE1='/home/growstore/Documents/Backfill/output/.flue-stage1';
 const STAMP=new Date().toISOString().replace(/[:.]/g,'-');
-const OUT=process.env.HO_OUT_DIR ?? (STAGE1+'/artifacts/handoff-'+(process.env.HO_MODEL_TAG??'run')+'-'+STAMP);
+const OUT=process.env.HO_OUT_DIR ?? (process.cwd()+'/artifacts/handoff-'+(process.env.HO_MODEL_TAG??'run')+'-'+STAMP);
 const W=OUT+'/workspace'; const JOURNAL=OUT+'/tool_journal.jsonl'; const DOC=OUT+'/handoff.md';
 const MODEL_ID=process.env.HO_MODEL_ID ?? 'Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS';
 const CTX=parseInt(process.env.HO_CTX??'32768',10), MAXTOK=parseInt(process.env.HO_MAXTOK??'8192',10);

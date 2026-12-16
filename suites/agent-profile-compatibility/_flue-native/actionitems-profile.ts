@@ -9,9 +9,8 @@ import { readFileSync, writeFileSync, appendFileSync, mkdirSync } from 'node:fs'
 import { createHash } from 'node:crypto';
 import * as v from 'valibot';
 
-const STAGE1 = '/home/growstore/Documents/Backfill/output/.flue-stage1';
 const STAMP = new Date().toISOString().replace(/[:.]/g, '-');
-const OUT = process.env.DA_OUT_DIR ?? (STAGE1 + '/artifacts/actionitems-' + (process.env.DA_MODEL_TAG ?? 'run') + '-' + STAMP);
+const OUT = process.env.DA_OUT_DIR ?? (process.cwd() + '/artifacts/actionitems-' + (process.env.DA_MODEL_TAG ?? 'run') + '-' + STAMP);
 const W = OUT + '/workspace';
 const JOURNAL = OUT + '/tool_journal.jsonl';
 const SUB = W + '/items.json';

@@ -9,10 +9,8 @@ import { readFileSync, writeFileSync, appendFileSync, mkdirSync, existsSync } fr
 import { createHash } from 'node:crypto';
 import * as v from 'valibot';
 
-const ROOT = '/home/growstore/Documents/Backfill';
-const STAGE1 = ROOT + '/output/.flue-stage1';
 const STAMP = new Date().toISOString().replace(/[:.]/g, '-');
-const OUT_DIR = process.env.TDD_OUT_DIR ?? (STAGE1 + '/artifacts/tdd-profile-brilliance-' + STAMP);
+const OUT_DIR = process.env.TDD_OUT_DIR ?? (process.cwd() + '/artifacts/tdd-profile-' + STAMP);
 const WORK_DIR = OUT_DIR + '/workspace';
 const JOURNAL = OUT_DIR + '/tool_journal.jsonl';
 const MODEL_CALLS = OUT_DIR + '/model_toolcalls.jsonl';

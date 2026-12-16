@@ -10,11 +10,8 @@ import { writeFileSync, appendFileSync, mkdirSync, readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto';
 import * as v from 'valibot';
 
-const ROOT = '/home/growstore/Documents/Backfill';
-const STAGE1 = ROOT + '/output/.flue-stage1';
-const SOURCES = '/home/growstore/Documents/Backfill/output/.flue-stage1/task/vendor/aux_sources.py';
 const STAMP = new Date().toISOString().replace(/[:.]/g, '-');
-const OUT_DIR = process.env.GC_OUT_DIR ?? (STAGE1 + '/artifacts/citations-profile-' + (process.env.GC_MODEL_TAG ?? 'run') + '-' + STAMP);
+const OUT_DIR = process.env.GC_OUT_DIR ?? (process.cwd() + '/artifacts/citations-profile-' + (process.env.GC_MODEL_TAG ?? 'run') + '-' + STAMP);
 const WORK_DIR = OUT_DIR + '/workspace';
 const JOURNAL = OUT_DIR + '/tool_journal.jsonl';
 const LEDGER = WORK_DIR + '/ledger.json';

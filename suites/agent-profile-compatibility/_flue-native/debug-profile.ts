@@ -10,14 +10,12 @@ import { readFileSync, writeFileSync, appendFileSync, mkdirSync, existsSync } fr
 import { createHash } from 'node:crypto';
 import * as v from 'valibot';
 
-const ROOT = '/home/growstore/Documents/Backfill';
-const STAGE1 = ROOT + '/output/.flue-stage1';
 const STAMP = new Date().toISOString().replace(/[:.]/g, '-');
-const OUT_DIR = process.env.DBG_OUT_DIR ?? (STAGE1 + '/artifacts/debug-profile-' + (process.env.DBG_MODEL_TAG ?? 'run') + '-' + STAMP);
+const OUT_DIR = process.env.DBG_OUT_DIR ?? (process.cwd() + '/artifacts/debug-profile-' + (process.env.DBG_MODEL_TAG ?? 'run') + '-' + STAMP);
 const WORK_DIR = OUT_DIR + '/workspace';
 const JOURNAL = OUT_DIR + '/tool_journal.jsonl';
 const MODEL_CALLS = OUT_DIR + '/model_toolcalls.jsonl';
-const FULL_SUITE = STAGE1 + '/task/debug_reference_tests.py';
+const FULL_SUITE = process.cwd() + '/task/debug_reference_tests.py';
 const MODEL_ID = process.env.DBG_MODEL_ID ?? 'Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS';
 const CTX = parseInt(process.env.DBG_CTX ?? '32768', 10);
 const MAXTOK = parseInt(process.env.DBG_MAXTOK ?? '8192', 10);

@@ -1,0 +1,18 @@
+{
+  "record_schema": "AuxGrade/1.0",
+  "run_id": "BRILL-20261209-131K-LOGIC",
+  "recorded_utc": "2026-12-09T05:39:34.755358+00:00",
+  "model": "Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS",
+  "date": "2026-12-09",
+  "target": "ids 25, 275, 525, 775, 1037 (5 records, clean-room clone at 127.0.0.1:5438)",
+  "mode": "ctx=131072, {REASON:logic}, --reasoningeffort low, genlimit=8192, tensor_split 3 7, maingpu 1, flash-attn default-on, cgroup MemoryHigh=24G/MemoryMax=32G, 85C watchdog",
+  "gates_reached": [],
+  "artifacts": 0,
+  "terminal": "run in progress at record time",
+  "attribution": "IN_PROGRESS",
+  "cause": "configuration record for replication; a verdict record is appended separately when the run settles (append-only: re-test is a new file)",
+  "model_attributable": null,
+  "verdict": "NO VERDICT",
+  "evidence_path": "/srv/auxilium/projects/AuxMemory/rebuild/backfill/model-comparison-20261208/runs/brilliance-5-20261208",
+  "model_findings": []
+}

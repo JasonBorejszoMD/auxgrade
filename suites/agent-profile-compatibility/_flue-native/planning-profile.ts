@@ -7,9 +7,8 @@ import { openAICompletionsApi } from '@earendil-works/pi-ai/api/openai-completio
 import { writeFileSync, appendFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import * as v from 'valibot';
-const STAGE1='/home/growstore/Documents/Backfill/output/.flue-stage1';
 const STAMP=new Date().toISOString().replace(/[:.]/g,'-');
-const OUT=process.env.PB_OUT_DIR ?? (STAGE1+'/artifacts/planning-'+(process.env.PB_MODEL_TAG??'run')+'-'+STAMP);
+const OUT=process.env.PB_OUT_DIR ?? (process.cwd()+'/artifacts/planning-'+(process.env.PB_MODEL_TAG??'run')+'-'+STAMP);
 const JOURNAL=OUT+'/tool_journal.jsonl'; const PLAN=OUT+'/plan.md';
 const MODEL_ID=process.env.PB_MODEL_ID ?? 'Qwen3.8-27B-Turbo-Brilliance-50X-RI-NEO-IQ4_XS';
 const CTX=parseInt(process.env.PB_CTX??'32768',10), MAXTOK=parseInt(process.env.PB_MAXTOK??'8192',10);
